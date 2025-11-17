@@ -1,0 +1,17 @@
+cbuild-pack:
+  resolved-packs:
+    - resolved-pack: ARM::CMSIS@6.1.0
+      selected-by-pack:
+        - ARM::CMSIS@^6.0.0
+    - resolved-pack: ARM::CMSIS-Compiler@2.1.0
+      selected-by-pack:
+        - ARM::CMSIS-Compiler@^2.1.0
+    - resolved-pack: ARM::CMSIS-RTX@5.9.0
+      selected-by-pack:
+        - ARM::CMSIS-RTX@5.9.0
+    - resolved-pack: NXP::FRDM-MCXN947_BSP@19.1.0-dev16
+      selected-by-pack:
+        - NXP::FRDM-MCXN947_BSP@^19.0.0
+    - resolved-pack: NXP::MCXN947_DFP@19.0.0
+      selected-by-pack:
+        - NXP::MCXN947_DFP@^19.0.0
